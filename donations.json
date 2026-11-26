@@ -1,0 +1,745 @@
+[
+  {
+    "id": "MP-001",
+    "name": "The Beef Before Christmas",
+    "tasting_note": "Pepper first, then currants. An unexpectedly firm handshake.",
+    "donor": "June Thistle",
+    "creator": "Alf Thistle",
+    "pickup_test": "passed",
+    "notes": "Historical beef-and-fruit mincemeat, made to a recipe from the donor’s 1894 household book.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 44
+      },
+      {
+        "name": "Beef",
+        "weight": 20
+      },
+      {
+        "name": "Currants",
+        "weight": 17
+      },
+      {
+        "name": "Apple",
+        "weight": 12
+      },
+      {
+        "name": "Suet",
+        "weight": 7
+      }
+    ],
+    "image": "assets/pies/01.jpg",
+    "ruling": "Accept",
+    "explanation": "The pie lifts intact and the named maker supplied a full ingredient list. The historical beef-and-fruit filling qualifies as mincemeat."
+  },
+  {
+    "id": "MP-002",
+    "name": "The Crumb of Theseus",
+    "tasting_note": "Excellent pastry. Several pieces would like to be catalogued separately.",
+    "donor": "Leonard Pike",
+    "creator": "Leonard Pike",
+    "pickup_test": "passed",
+    "notes": "Patched lid over an intact pastry shell. The donor describes the filling as sweet mincemeat.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 47
+      },
+      {
+        "name": "Apple",
+        "weight": 23
+      },
+      {
+        "name": "Raisins",
+        "weight": 18
+      },
+      {
+        "name": "Orange peel",
+        "weight": 7
+      },
+      {
+        "name": "Sugar",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/02.jpg",
+    "ruling": "Accept",
+    "explanation": "The patched pie lifted as one unit. Leonard is named as maker and lists the ingredients of the sweet mincemeat."
+  },
+  {
+    "id": "MP-003",
+    "name": "The Family Secret",
+    "tasting_note": "Notes of orange peel and a refusal to elaborate.",
+    "donor": "Nell Partridge",
+    "creator": "Ethel Partridge",
+    "pickup_test": "passed",
+    "notes": "Ethel confirms it is sweet mincemeat and can send the complete recipe after Boxing Day. The deposit form mentions orange peel only.",
+    "ingredients": [
+      {
+        "name": "Orange peel",
+        "weight": null
+      }
+    ],
+    "image": "assets/pies/03.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The maker and filling are known, but one named ingredient is only a partial list. Ethel can provide the complete list."
+  },
+  {
+    "id": "MP-004",
+    "name": "The Raspberry Form B",
+    "tasting_note": "Bright and tart. Quite decisive about it.",
+    "donor": "Sid Plumley",
+    "creator": "Sid Plumley",
+    "pickup_test": "passed",
+    "notes": "The donor confirms the filling is raspberry jam only.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 50
+      },
+      {
+        "name": "Raspberries",
+        "weight": 33
+      },
+      {
+        "name": "Sugar",
+        "weight": 17
+      }
+    ],
+    "image": "assets/pies/04.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The donor confirms this is a jam tart with no mincemeat. An intact pastry shell does not bring it within scope."
+  },
+  {
+    "id": "MP-005",
+    "name": "A Provisional Christmas",
+    "tasting_note": "Orange on the nose. A short meeting with cinnamon.",
+    "donor": "Dee Clerk",
+    "creator": null,
+    "pickup_test": "passed",
+    "notes": "Sweet mincemeat. Donor collected it from the village baking stall and can contact the stallholder to identify its maker.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 45
+      },
+      {
+        "name": "Apple",
+        "weight": 25
+      },
+      {
+        "name": "Raisins",
+        "weight": 19
+      },
+      {
+        "name": "Orange peel",
+        "weight": 7
+      },
+      {
+        "name": "Spices",
+        "weight": 4
+      }
+    ],
+    "image": "assets/pies/05.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The pie lifts intact and the mincemeat ingredients are listed. The maker’s name is missing, and the donor has a way to obtain it."
+  },
+  {
+    "id": "MP-006",
+    "name": "The Weight of Tradition",
+    "tasting_note": "A little sharp at first. Settles down without a fuss.",
+    "donor": "Gwen Dallow",
+    "creator": "Gwen Dallow",
+    "pickup_test": "passed",
+    "notes": "Donor confirms the list is complete and the filling is sweet mincemeat. The family recipe uses handfuls.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": null
+      },
+      {
+        "name": "Apple",
+        "weight": null
+      },
+      {
+        "name": "Raisins",
+        "weight": null
+      },
+      {
+        "name": "Lemon peel",
+        "weight": null
+      },
+      {
+        "name": "Suet",
+        "weight": null
+      },
+      {
+        "name": "Spices",
+        "weight": null
+      }
+    ],
+    "image": "assets/pies/06.jpg",
+    "ruling": "Accept",
+    "explanation": "The complete ingredient list and named maker are sufficient paperwork. The pie lifts intact and contains sweet mincemeat, so weights are unnecessary."
+  },
+  {
+    "id": "MP-007",
+    "name": "A Lattice of Intent",
+    "tasting_note": "Toasted edges and a discreet quantity of lemon.",
+    "donor": "Wilf Calder",
+    "creator": "Alice Calder",
+    "pickup_test": "passed",
+    "notes": "Alice identifies the filling as modern sweet mincemeat and supplied this complete list.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 42
+      },
+      {
+        "name": "Apple",
+        "weight": 26
+      },
+      {
+        "name": "Currants",
+        "weight": 20
+      },
+      {
+        "name": "Lemon peel",
+        "weight": 7
+      },
+      {
+        "name": "Sugar",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/07.jpg",
+    "ruling": "Accept",
+    "explanation": "The pie lifts intact, the sweet mincemeat is documented and the paperwork identifies Alice as the maker."
+  },
+  {
+    "id": "MP-008",
+    "name": "Parcel of Corners",
+    "tasting_note": "Buttery and very crisp at each end.",
+    "donor": "Maud Prynne",
+    "creator": "Maud Prynne",
+    "pickup_test": "failed",
+    "notes": "All that was deposited is three loose pastry trimmings. There is no filled pie in the parcel.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 100
+      }
+    ],
+    "image": "assets/pies/08.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The parcel consists entirely of loose pastry pieces with no filling. The deposit is outside the collection scope."
+  },
+  {
+    "id": "MP-009",
+    "name": "The Snow Day Minute",
+    "tasting_note": "Clove, apple and a modest amount of ceremony.",
+    "donor": "Pip Brewer",
+    "creator": "Tess Brewer",
+    "pickup_test": "passed",
+    "notes": "Complete recipe supplied for a sweet mincemeat filling.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 41
+      },
+      {
+        "name": "Apple",
+        "weight": 27
+      },
+      {
+        "name": "Raisins",
+        "weight": 21
+      },
+      {
+        "name": "Sugar",
+        "weight": 8
+      },
+      {
+        "name": "Spices",
+        "weight": 3
+      }
+    ],
+    "image": "assets/pies/09.jpg",
+    "ruling": "Accept",
+    "explanation": "It lifts in one piece and contains sweet mincemeat. The paperwork gives both the maker and the complete ingredients."
+  },
+  {
+    "id": "MP-010",
+    "name": "The Double Entry",
+    "tasting_note": "Dark fruit. Leaves a surprisingly tidy finish.",
+    "donor": "Ernest Wren",
+    "creator": "Ernest Wren",
+    "pickup_test": "pending",
+    "notes": "Sweet mincemeat and complete recipe. Arrived frozen, so the pickup test was deferred. The donor has offered a thawed pie for the test.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 43
+      },
+      {
+        "name": "Currants",
+        "weight": 25
+      },
+      {
+        "name": "Apple",
+        "weight": 18
+      },
+      {
+        "name": "Suet",
+        "weight": 9
+      },
+      {
+        "name": "Spices",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/10.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The filling and paperwork qualify. The pickup test is pending, so the desk still needs evidence that the pie lifts as one unit."
+  },
+  {
+    "id": "MP-011",
+    "name": "The Braided Amendment",
+    "tasting_note": "Citrus, then currants, then back to citrus.",
+    "donor": "Jo Nettles",
+    "creator": "Jo Nettles",
+    "pickup_test": "passed",
+    "notes": "The label says ‘mince’ and lists both fruit and lamb. Jo can confirm whether the mixture was a historical mincemeat or a separate savoury filling with fruit garnish.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 45
+      },
+      {
+        "name": "Lamb",
+        "weight": 27
+      },
+      {
+        "name": "Currants",
+        "weight": 13
+      },
+      {
+        "name": "Apple",
+        "weight": 10
+      },
+      {
+        "name": "Orange peel",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/11.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The ingredients alone leave the type of filling uncertain. The donor can clarify whether the lamb and fruit were prepared as mincemeat."
+  },
+  {
+    "id": "MP-012",
+    "name": "The Cheddar Circular",
+    "tasting_note": "A sharp opening. The finish is equally firm.",
+    "donor": "Bridget Salt",
+    "creator": "Bridget Salt",
+    "pickup_test": "passed",
+    "notes": "Open cheese and onion tart. The recipe and donor both confirm there is no mincemeat.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 42
+      },
+      {
+        "name": "Cheddar",
+        "weight": 34
+      },
+      {
+        "name": "Onion",
+        "weight": 17
+      },
+      {
+        "name": "Egg",
+        "weight": 7
+      }
+    ],
+    "image": "assets/pies/12.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The documented cheese and onion filling contains no mincemeat. The tart belongs outside this collection."
+  },
+  {
+    "id": "MP-013",
+    "name": "Leaves on File",
+    "tasting_note": "Stewed apple and a pleasantly dry edge.",
+    "donor": "Audrey Finch",
+    "creator": "Audrey Finch",
+    "pickup_test": "passed",
+    "notes": "Maker confirms this is a plant-based sweet mincemeat and the ingredient list is complete.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 41
+      },
+      {
+        "name": "Apple",
+        "weight": 27
+      },
+      {
+        "name": "Raisins",
+        "weight": 20
+      },
+      {
+        "name": "Orange peel",
+        "weight": 8
+      },
+      {
+        "name": "Spices",
+        "weight": 4
+      }
+    ],
+    "image": "assets/pies/13.jpg",
+    "ruling": "Accept",
+    "explanation": "The intact pie contains documented sweet mincemeat. The maker and complete ingredients are supplied."
+  },
+  {
+    "id": "MP-014",
+    "name": "An Acute Christmas",
+    "tasting_note": "A crisp point and a mellow middle.",
+    "donor": "Connie Stiles",
+    "creator": "Connie Stiles",
+    "pickup_test": "passed",
+    "notes": "Folded triangular pie containing sweet mincemeat. Connie’s recipe gives the full ingredient list.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": null
+      },
+      {
+        "name": "Apple",
+        "weight": null
+      },
+      {
+        "name": "Raisins",
+        "weight": null
+      },
+      {
+        "name": "Orange peel",
+        "weight": null
+      },
+      {
+        "name": "Sugar",
+        "weight": null
+      },
+      {
+        "name": "Spices",
+        "weight": null
+      }
+    ],
+    "image": "assets/pies/14.jpg",
+    "ruling": "Accept",
+    "explanation": "The triangle lifts as a single pie. Connie is named, the mincemeat is confirmed and all its ingredients are listed."
+  },
+  {
+    "id": "MP-015",
+    "name": "The Unsealed Envelope",
+    "tasting_note": "Good orange notes. Rather brisk pastry.",
+    "donor": "Basil Rook",
+    "creator": "Meryl Rook",
+    "pickup_test": "passed",
+    "notes": "Meryl confirms sweet mincemeat. The envelope containing the full ingredient list was empty when opened. She can provide a duplicate.",
+    "ingredients": [],
+    "image": "assets/pies/15.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The pie passes the pickup test and the named maker confirms mincemeat. A duplicate ingredient list is needed to complete the paperwork."
+  },
+  {
+    "id": "MP-016",
+    "name": "The Two-Line Minute",
+    "tasting_note": "A first note of prune. The second agrees.",
+    "donor": "Stanley Beck",
+    "creator": "Stanley Beck",
+    "pickup_test": "passed",
+    "notes": "Prune and apple sweet mincemeat. The complete recipe is attached.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 40
+      },
+      {
+        "name": "Prunes",
+        "weight": 23
+      },
+      {
+        "name": "Apple",
+        "weight": 21
+      },
+      {
+        "name": "Currants",
+        "weight": 10
+      },
+      {
+        "name": "Sugar",
+        "weight": 6
+      }
+    ],
+    "image": "assets/pies/16.jpg",
+    "ruling": "Accept",
+    "explanation": "The prune and apple filling is confirmed as sweet mincemeat. The pie lifts intact and Stanley has completed the paperwork."
+  },
+  {
+    "id": "MP-017",
+    "name": "Star in Duplicate",
+    "tasting_note": "Crumbs at every point. Very even-handed.",
+    "donor": "Kit Button",
+    "creator": null,
+    "pickup_test": "passed",
+    "notes": "Sweet mincemeat and full ingredient list supplied. Two bakers used the same star tin at the fundraiser. Kit can check whose batch this came from.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 45
+      },
+      {
+        "name": "Raisins",
+        "weight": 23
+      },
+      {
+        "name": "Apple",
+        "weight": 19
+      },
+      {
+        "name": "Orange peel",
+        "weight": 8
+      },
+      {
+        "name": "Sugar",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/17.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The pie qualifies on pickup and filling. Kit can verify which baker made this particular pie."
+  },
+  {
+    "id": "MP-018",
+    "name": "Papers in Triplicate",
+    "tasting_note": "Flaky at the edges. Quite orderly underneath.",
+    "donor": "Celia Nook",
+    "creator": "Sidney Nook",
+    "pickup_test": "passed",
+    "notes": "Historical lamb mincemeat with dried fruit. The named baker has provided the complete recipe.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 46
+      },
+      {
+        "name": "Lamb",
+        "weight": 17
+      },
+      {
+        "name": "Currants",
+        "weight": 16
+      },
+      {
+        "name": "Apple",
+        "weight": 13
+      },
+      {
+        "name": "Suet",
+        "weight": 8
+      }
+    ],
+    "image": "assets/pies/18.jpg",
+    "ruling": "Accept",
+    "explanation": "The documented lamb-and-fruit mincemeat is in scope. The pie lifts intact and Sidney supplied a full ingredient list."
+  },
+  {
+    "id": "MP-019",
+    "name": "The Brown Paper Reserve",
+    "tasting_note": "Dark pastry and a faint suggestion of clove.",
+    "donor": "Ivor Holt",
+    "creator": "Mina Holt",
+    "pickup_test": "pending",
+    "notes": "Complete recipe for sweet mincemeat. The paper wrapper is stuck to the underside. The desk has recorded no pickup result and the donor can bring a replacement from the same batch.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 43
+      },
+      {
+        "name": "Apple",
+        "weight": 23
+      },
+      {
+        "name": "Currants",
+        "weight": 19
+      },
+      {
+        "name": "Prunes",
+        "weight": 10
+      },
+      {
+        "name": "Spices",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/19.jpg",
+    "ruling": "Return for Details",
+    "explanation": "The desk has no completed pickup test. A replacement from the batch would let the archivist check whether the pie lifts as one unit."
+  },
+  {
+    "id": "MP-020",
+    "name": "Occasionally Chocolate",
+    "tasting_note": "Dark chocolate. Maintains its position.",
+    "donor": "Angus Penn",
+    "creator": "Angus Penn",
+    "pickup_test": "passed",
+    "notes": "The maker confirms this is a ganache tart with no mincemeat beneath the surface.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 36
+      },
+      {
+        "name": "Chocolate",
+        "weight": 32
+      },
+      {
+        "name": "Cream",
+        "weight": 26
+      },
+      {
+        "name": "Sugar",
+        "weight": 6
+      }
+    ],
+    "image": "assets/pies/20.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The ganache is the only filling. The donor has established that the tart contains no mincemeat."
+  },
+  {
+    "id": "MP-021",
+    "name": "Spiral Bound",
+    "tasting_note": "Warm spice and a slow turn towards orange.",
+    "donor": "Rose Penfold",
+    "creator": "Rose Penfold",
+    "pickup_test": "passed",
+    "notes": "Complete ingredient list supplied for a sweet mincemeat filling. The spiral was cut from spare pastry.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 48
+      },
+      {
+        "name": "Apple",
+        "weight": 21
+      },
+      {
+        "name": "Raisins",
+        "weight": 17
+      },
+      {
+        "name": "Orange peel",
+        "weight": 9
+      },
+      {
+        "name": "Spices",
+        "weight": 5
+      }
+    ],
+    "image": "assets/pies/21.jpg",
+    "ruling": "Accept",
+    "explanation": "The spiral pie lifts intact and contains sweet mincemeat. Rose supplied the maker’s name and complete ingredients."
+  },
+  {
+    "id": "MP-022",
+    "name": "The Quince Query",
+    "tasting_note": "Quince first, with a very tidy finish.",
+    "donor": "Dot Fenwick",
+    "creator": "Dot Fenwick",
+    "pickup_test": "passed",
+    "notes": "Donor confirms the filling is quince preserve with no added mincemeat.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 45
+      },
+      {
+        "name": "Quince",
+        "weight": 38
+      },
+      {
+        "name": "Sugar",
+        "weight": 17
+      }
+    ],
+    "image": "assets/pies/22.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The donor identifies the filling as quince preserve alone. A lattice lid does not change the absence of mincemeat."
+  },
+  {
+    "id": "MP-023",
+    "name": "A Matter of Squares",
+    "tasting_note": "A crisp top with alternating degrees of crispness.",
+    "donor": "Malcolm Ash",
+    "creator": "Bea Ash",
+    "pickup_test": "passed",
+    "notes": "Bea supplied the full recipe and identifies the filling as apple-and-currant sweet mincemeat.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": 47
+      },
+      {
+        "name": "Apple",
+        "weight": 23
+      },
+      {
+        "name": "Currants",
+        "weight": 18
+      },
+      {
+        "name": "Suet",
+        "weight": 8
+      },
+      {
+        "name": "Spices",
+        "weight": 4
+      }
+    ],
+    "image": "assets/pies/23.jpg",
+    "ruling": "Accept",
+    "explanation": "The checkerboard lid and base lift together. The named maker supplied the full ingredient list and confirmed sweet mincemeat."
+  },
+  {
+    "id": "MP-024",
+    "name": "Several Small Apertures",
+    "tasting_note": "Pear and spice. Nothing much escapes.",
+    "donor": "Pat Dibble",
+    "creator": "Pat Dibble",
+    "pickup_test": "passed",
+    "notes": "Pat confirms the filling is pear compote only, with no mincemeat.",
+    "ingredients": [
+      {
+        "name": "Pastry",
+        "weight": null
+      },
+      {
+        "name": "Pear",
+        "weight": null
+      },
+      {
+        "name": "Sugar",
+        "weight": null
+      },
+      {
+        "name": "Spices",
+        "weight": null
+      }
+    ],
+    "image": "assets/pies/24.jpg",
+    "ruling": "Refer Elsewhere",
+    "explanation": "The maker confirms this is filled only with pear compote. The pie is outside scope because it has no mincemeat."
+  }
+]
