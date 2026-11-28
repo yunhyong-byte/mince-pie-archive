@@ -120,7 +120,29 @@ best = register(DATABASE, player, result)
 
 st.markdown('<div class="masthead">Mince Pie Archive <span> / </span> Intake desk</div>', unsafe_allow_html=True)
 st.title("The Head Archivist Will See You Now")
-st.write("You’re covering the intake desk. Review ten submissions and stamp each deposit form.")
+
+if not st.session_state.get("intro_seen", False):
+    st.markdown("""
+Overnight, a cyberattack knocked the Mince Pie Archive’s catalogue offline and
+disabled the cryogenic vault. Staff carried what they could to a
+backup freezer. Some pies survived. Others had already thawed by the time anyone
+opened the vault.
+
+The 1413 parchment listing the ingredients of Henry V’s coronation pie is safe.
+The pies on several shelves will have to be replaced. Yesterday’s public appeal
+brought in offers of pie donations. The first donor is already at the desk, holding a hatbox.
+
+You’re the acting intake archivist. Use the collection policy and each
+donor’s paperwork to decide what comes into the collection. Stamp **Accept**,
+**Return for Details**, or **Refer Elsewhere**.
+""")
+
+    if st.button("Open the intake desk", type="primary"):
+        st.session_state.intro_seen = True
+        st.rerun()
+
+    st.stop()
+
 with st.expander("Collection policy"):
     st.write("**Accept** when the pie lifts as one unit, contains historical meat mincemeat or modern "
              "sweet mincemeat, and has a named creator and a complete ingredient list. Weights are optional.")
